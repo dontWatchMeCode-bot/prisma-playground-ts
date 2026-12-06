@@ -6,10 +6,14 @@ directories, so every checkout can keep its own database connection.
 
 ## Run
 
+Use an existing MySQL database with at least one table. The example Prisma schema
+has no models until you introspect the database.
+
 ```bash
 npm install
 cp .env.example .env
 # set the MySQL host, port, user, password and database name
+npm run pull
 npm start
 ```
 
